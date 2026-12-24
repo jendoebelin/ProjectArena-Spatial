@@ -1,0 +1,280 @@
+[
+ {
+  "channel": "rules",
+  "title": "Server rules",
+  "color": "#ff4d6a",
+  "text": "Welcome to Project Arena! Keep it friendly, keep it fun.\n\n**1. Be respectful.** No harassment, bullying, hate speech, slurs or threats, here or in the game.\n**2. Keep it clean.** No NSFW, gore or shock content. Players here are 13 and older.\n**3. Play fair.** No cheating, exploits or modified game files in online play. Found a bug that gives an edge? Report it, don't use it.\n**4. Protect privacy.** Don't share anyone's personal information: real names, addresses, photos or accounts, yours included.\n**5. No spam.** No flooding, chain messages or unrelated advertising. Streamers: share your streams and clips in #streaming and #highlights.\n**6. Use the right channel.** Bugs in #bug-reports, ideas in #feedback-and-ideas, finding a match in #looking-for-match.\n**7. Report problems, don't fight them.** Trouble with a player in the game? Use MENU > REPORT PLAYER (and MUTE). Here, message a moderator.\n**8. Follow Discord's rules:** https://discord.com/terms and https://discord.com/guidelines\n\nModerators may warn, mute or remove anyone who breaks these rules, and serious cases can be banned from the game's servers too. By staying here you agree to them. Have fun out there!"
+ },
+ {
+  "channel": "the-crowd",
+  "title": "The Crowd: cheer from your phone",
+  "color": "#ff6a1a",
+  "image": "action.png",
+  "text": "Follow any online match live on your phone, no app or sign-in needed:\n**https://crowd.aftersparc.com**\n\n1. Open the link on your phone (Android or iPhone). Live matches show up by themselves.\n2. Tap a match to see the score, the clock, both players' flags and their stats.\n3. Tap **CHEER** for a side, as fast as you like. Turn on **SHAKE TO CHEER** to cheer by shaking your phone.\n4. **WAVE FLAG** puts your side's flag up in the stands.\n5. **CALL IT**: guess who scores next to earn fan points.\n\nThe players hear you: the crowd gets louder, their end's lights flash, and hearts and stars burst from the stands.\nTip: add the page to your home screen to open it like an app."
+ },
+ {
+  "channel": "bug-reports",
+  "title": "How to report a bug",
+  "color": "#ffd34d",
+  "image": "bug.png",
+  "text": "**Best way: report it in the game, right after it happens.**\nMENU > **REPORT A BUG** > pick what kind of problem > add a short note > **SEND REPORT**.\nIt sends your note, your settings and the game's recent log, which shows us what went wrong. Nothing else.\n\n**Or post it here.** Please include:\n- what happened, and what you expected\n- Quest or PC, and your game version (bottom of the main menu)\n- a picture or clip if you have one\n\n**On GitHub:** https://github.com/jendoebelin/ProjectArena-public/issues\n\nGood ideas get credited by name in the release notes."
+ },
+ {
+  "channel": "streaming",
+  "title": "Streaming Project Arena (OBS)",
+  "color": "#a46bff",
+  "text": "The PC version can draw **only the players and balls, with nothing behind them**, so you can put any background behind them in OBS.\n\n1. Start the spectator: `ProjectArena.exe --spectate --layer 3`, or press **V** in the spectator window until the view is **KEY**.\n2. In OBS, add a **Game Capture**: Capture specific window > **Project Arena - Spectator**, and tick **Allow Transparency**.\n3. Put a background under it: a picture, a video, or one from the streaming kit.\n\n**Streaming kit** (backgrounds, camera guides and the full guide): the streaming-kit zip on\n**https://github.com/jendoebelin/ProjectArena-public/releases**\n\nIn the spectator window, **F1** shows all the controls. An Xbox or PlayStation controller works too."
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.7: THE CROWD",
+  "color": "#4dffa6",
+  "image": "action.png",
+  "text": "Fans can now follow online matches live on their phones at **https://crowd.aftersparc.com**: the score, flags, live stats and careers.\n\nEvery cheer reaches the arena: a crowd that gets louder, flashing end lights, hearts and stars bursting from the stands, and a flag in the stands for every fan waving one.\n\nAlso new: **SETTINGS > CROWD** to turn the crowd down or off, and strikes now count in your stats.\n\n**Join the alpha:** https://www.meta.com/s/4NDP5YlGM\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases\nBugs > **#bug-reports** | Ideas > **#feedback-and-ideas**"
+ },
+ {
+  "channel": "quest-board",
+  "title": "The Quest Board",
+  "color": "#ff4d6a",
+  "text": "What we are working on and looking at, thanks to your reports and ideas.\n\n**Coming in 0.3.8**\n- **Host match options:** shields on or off (HOTDOG MODE), knuckle guards on or off, match time (including no limit), round timers for Advanced\n- Hosts can remove a player from their arena\n- Smooth turning (a setting, for players and spectators)\n- A foul ball bounces back instead of dissolving\n- SAVE AND APPLY in the avatar builder\n- Push-to-talk that suits each controller (Index, Vive, Windows Mixed Reality)\n- Smoother frame times\n\n**On the board** (we are looking at these)\n- Body turning, ducking and bending when you dodge; smoother bot movement\n- A country banner separate from your outfit\n- The arena's look: darker floor and frame, a sky\n\nGot an idea? Post it in **#feedback-and-ideas**."
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.8: MATCH OPTIONS & HOTDOG MODE",
+  "color": "#4dffa6",
+  "image": "action.png",
+  "text": "**Hosts choose the match:** shields on or off (**HOTDOG MODE** 🌭), knuckle guards on or off, match time from 1 to 15 minutes or **FREE PLAY**, and round timers for Advanced.\n\nAlso new: hosts can remove a player; hot dogs and smiley faces in HOTDOG cheers; foam fingers for players without a country; stairs through the stands and smooth walls; stats for HOTDOG and custom matches; foul balls bounce back to you; smooth turning for spectators; SAVE AND APPLY in the avatar builder; better push-to-talk on Index.\n\nThanks to **R0gueICE** for testing and ideas!\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "quest-board",
+  "title": "The Quest Board (updated for 0.3.8)",
+  "color": "#ff4d6a",
+  "text": "**Done in 0.3.8** ✅\n- Host match options: shields (HOTDOG MODE), knuckle guards, match time and FREE PLAY, round timers\n- Hosts can remove a player\n- Smooth turning for spectators\n- A foul ball bounces back instead of dissolving\n- SAVE AND APPLY in the avatar builder\n- Push-to-talk that suits each controller\n- Smoother frame times (part one)\n- Smooth walls and stairs through the stands\n\n**On the board** (we are looking at these)\n- The arena's look: darker floor and frame, a sky (mock-ups for review: https://github.com/jendoebelin/ProjectArena-public/issues/9)\n- Body turning, ducking and bending when you dodge; smoother bot movement\n- A country banner separate from your outfit\n- Higher process priority on PC; flicker on the coloured borders\n- Free play: switching players when others wait\n\nGot an idea? Post it in **#feedback-and-ideas**, or on GitHub: https://github.com/jendoebelin/ProjectArena-public/issues"
+ },
+ {
+  "channel": "get-the-game",
+  "title": "Get the game: which version?",
+  "color": "#1ab3ff",
+  "text": "**Project Arena is free.** Pick the version for your setup:\n\n🥽 **Meta Quest 2, 3, 3S or Pro** → the Meta Horizon Store (below). Easiest, and it updates itself.\n🖥️ **PC VR** (Valve Index, Vive, Windows Mixed Reality, or a Quest on Link) → the PC version from GitHub.\n👀 **No headset?** → the PC version too: without a headset it opens as a spectator window, so you can watch live matches.\n📱 **Just want to cheer?** → The Crowd on your phone: https://crowd.aftersparc.com\n🎮 **Steam:** coming soon.\n\nQuest and PC players meet in the same rooms online."
+ },
+ {
+  "channel": "get-the-game",
+  "title": "Meta Quest: get it from the store",
+  "color": "#1ab3ff",
+  "text": "1. On your phone or computer, signed in to the **Meta account your headset uses**, open\n   **https://www.meta.com/experiences/1342896058915258/** and press **Get**. It's free.\n   (Or in the headset: the **Store**, **Project Arena**, **Get**.)\n2. Find it in your **Library** on the headset and start it.\n\n**Updates** install by themselves. If the game says **UPDATE AVAILABLE**, press **UPDATE NOW**: everyone needs the newest version to play online.\n\n**Already have the alpha?** It's the same app: nothing to reinstall.\n**Sideloading the APK from GitHub?** The store version and the GitHub APK can't be installed over each other. To switch, uninstall the old one first (this starts your statistics fresh)."
+ },
+ {
+  "channel": "get-the-game",
+  "title": "PC VR, or watching on a PC",
+  "color": "#1ab3ff",
+  "text": "1. Download the PC zip: **https://github.com/jendoebelin/ProjectArena-public/releases/latest**\n2. Unzip it anywhere (keep the **assets** folder next to **ProjectArena.exe**).\n3. **To play:** start SteamVR (or Quest Link), put your headset on, then run **ProjectArena.exe**.\n4. **To watch:** run **ProjectArena.exe** without a headset. It finds a live match by itself. **F1** shows the controls.\n\n**Updating:** download the new zip and unzip it over the old folder (or into a new one). Your settings and avatar are kept in **%APPDATA%\\ProjectArena**.\n**Streamers:** see **#streaming** for OBS."
+ },
+ {
+  "channel": "faq",
+  "title": "Frequently asked questions",
+  "color": "#ffd34d",
+  "text": "**Is it free?** Yes, on Quest and PC.\n\n**How do I get it?** See **#get-the-game**.\n\n**Can Quest and PC players play together?** Yes, in the same online rooms.\n\n**Do I need a headset to watch?** No. The PC version opens as a spectator window without a headset, and The Crowd works on any phone: https://crowd.aftersparc.com\n\n**It says UPDATE AVAILABLE.** Update from your Quest Library (or download the new PC zip). Online play needs everyone on the newest version.\n\n**How do I find a match?** MULTIPLAYER > check **ONLINE: ON** > **HOST A ROOM**, or pick a room to join. Or ask in **#looking-for-match**.\n\n**How do I talk?** Hold the **left grip** in a room (push to talk). SETTINGS > VOICE AND MUTES has open mic and mutes.\n\n**What is HOTDOG MODE?** A match with shields off: the host sets it in MATCH OPTIONS.\n\n**What do you keep about me?** Your player name and your online match statistics (public in the game). Delete them any time: **MY STATS > DELETE MY STATS**. Voice is never recorded. Privacy policy: https://github.com/jendoebelin/ProjectArena-public/blob/main/docs/PRIVACY.md\n\n**Is it on Steam?** Coming soon.\n\n**Something's broken?** Report it in the game (MENU > REPORT A BUG) or in **#bug-reports**. Stuck? Ask in **#help**."
+ },
+ {
+  "channel": "help",
+  "title": "How to get help (please read)",
+  "color": "#a46bff",
+  "text": "Stuck installing, connecting or playing? Ask here. You'll get an answer faster if you include:\n\n1. **Quest or PC** (and which headset)\n2. **Your game version** (bottom of the main menu)\n3. **What you tried, and what happened** (an error message or a picture helps)\n\nCheck **#faq** first: the answer may be there.\nFound a bug? **#bug-reports** (or MENU > REPORT A BUG in the game, which sends us the details).\nNever share passwords, account details or personal information here."
+ },
+ {
+  "channel": "faq",
+  "title": "How to play your first match",
+  "color": "#1ab3ff",
+  "text": "**Practice:** MAIN MENU > **PLAY PRACTICE** > pick the rules > **START PRACTICE**. You play the bot.\n\n**Online:** MAIN MENU > **MULTIPLAYER**, check it says **ONLINE: ON**, then\n- **HOST A ROOM** to open your own arena: pick the rules, set **MATCH OPTIONS**, then **OPEN MY ARENA**, or\n- pick an arena in the list to join it.\n\nWaiting outside the tank? Press **JOIN QUEUE** to play next. Two players meet in the middle: **bump fists** to start.\n\n**The rules:** BASIC is a timed match (3 minutes unless the host changes it). ADVANCED is best of three rounds, first to 4 points.\n**MATCH OPTIONS** (the host's): shields on or off (**HOTDOG MODE** 🌭), knuckle guards, match time or **FREE PLAY** (no clock, no winner), and round timers for Advanced.\n\n**Talk:** hold the **left grip** (push to talk).\n**Re-centre:** press **B** or click a thumbstick.\n**More help in the game:** MENU > **HOW TO PLAY**."
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.10: A NEW PRACTICE BOT",
+  "color": "#4dffa6",
+  "image": "practice_0310.png",
+  "text": "**A new practice bot.** It moves like a person: it steps, leans and ducks out of the way, uses either hand, catches its own ball, and stands one of six ways each match (yes, there's a monkey 🐒).\n\n**Choose its level** in PRACTICE > MATCH OPTIONS, from ROOKIE to **UNBEATABLE** (can you score one?), or turn on **MATCH MY LEVEL** and it follows you: better when you score, easier when it does. **FIST BUMP FIRST** meets it in the centre before the match.\n\nAlso new: a soft tick in the last 10 seconds of a timed match or round; avatar shoulders that rise with your arms; a blocked ball can't instantly count against the one who blocked it; **RECORD MY MATCHES** (off unless you turn it on, and it stays on your headset).\n\nSince the last post, 0.3.9 fixed stats for points from returned balls and voice after a late microphone yes. Thanks to **astrobleem** for finding both, and to **R0gueICE** for the bot ideas!\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "WHAT'S IN PROJECT ARENA ⚡ THE SPORT",
+  "color": "#4dffa6",
+  "image": "show_sport.png",
+  "text": "- **Curve it.** Spin your wrist on the throw and the ball bends in the air.\n- **Bank it** off the walls to come at someone from the side.\n- **Punch it back** with your knuckle guards. A punch adds your fist's speed.\n- **Block it** with the shield that powers up from the ball in your hand.\n- **Catch your own ball** as it comes home, or get hit by it.\n- **Strikes** make your next ball bigger and faster.\n- **Basic or Advanced rules.** Hosts set shields, knuckle guards and the clock, or go **HOTDOG MODE** 🌭: no shields at all."
+ },
+ {
+  "channel": "announcements",
+  "title": "🌐 PLAY ANYONE",
+  "color": "#4dffa6",
+  "image": "show_meet.png",
+  "text": "- **Quest and PC players in the same rooms.**\n- Host a room or join one, queue up, and **start every match with a fist bump** in the centre.\n- **Voice chat**, push-to-talk or open mic.\n- **Free and open source.**"
+ },
+ {
+  "channel": "announcements",
+  "title": "🤖 THE BOT",
+  "color": "#4dffa6",
+  "text": "- **Six levels, ROOKIE to UNBEATABLE.** It moves like a person: reaction time, arm's reach, hand speed. It steps, leans and ducks, and uses either hand.\n- **UNBEATABLE** reads every ball's real physics. In our tests: 4,800 hard throws, never hit once.\n- **MATCH MY LEVEL** keeps every match close.\n- **Six stances**, monkey included. It'll fist bump you (the karate one bows)."
+ },
+ {
+  "channel": "announcements",
+  "title": "🧍 YOU",
+  "color": "#4dffa6",
+  "image": "show_you.png",
+  "text": "- **Build your avatar:** two body types, four faces each, 14 outfits including LIVE suits with pulses running through them.\n- **Hair that swings** as you move.\n- **Play for your country:** over 200 flags, with team kits.\n- **Career stats** on the big screen over the court for everyone to see, and a **MY STATS** dashboard."
+ },
+ {
+  "channel": "announcements",
+  "title": "🎥 WATCH & STREAM",
+  "color": "#4dffa6",
+  "image": "show_watch.png",
+  "text": "- **Spectate any live match in VR.** Fly the camera, save camera spots, share them with your team.\n- **On PC, no headset needed:** a spectator window with controller support, broadcast close-ups at the fist bump, a VS screen, view layers and a transparent background for OBS.\n- A ready-made **streaming kit**."
+ },
+ {
+  "channel": "announcements",
+  "title": "📱 THE CROWD",
+  "color": "#4dffa6",
+  "image": "show_crowd.png",
+  "text": "- **Fans cheer from their phones** at crowd.aftersparc.com.\n- **Their flags rise in the stands**, cheers burst out as hearts and stars, and **the arena roars** with them.\n\nBonus: **passthrough**, so you can see your own room around the court.\n\n**Quest:** https://www.meta.com/s/4NDP5YlGM\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.11: THE DIAMOND ROOM",
+  "color": "#4dffa6",
+  "image": "diamond_0311.png",
+  "text": "**Project Arena** is a free, open-source VR disc sport for Meta Quest and PC VR, with online play between the two.\n\n**💎 New: EXPERIMENTAL, the DIAMOND room.** The court rolled 45 degrees: no flat floor, corners straight up, down and to each side. You each stand on a floating platform, and the ball flies right through the platforms and the V below them, so it can come up at you from underneath. Basic rules with all the options (shields or HOTDOG 🌭, knuckle guards, match time). PRACTICE > EXPERIMENTAL against the bot for now; online rooms are next.\n\n**👁 FIELD OF VIEW** (SETTINGS > GRAPHICS AND VIEW): make the arena feel bigger or closer, from -20% to +20%. You see the arena while you set it.\n\n**🤜🤛 A real fist bump.** Each player has a ring over the centre line: hold a closed fist in yours to offer it, or meet theirs. Nobody can force the start, and the bot plays along.\n\n**Also new:** each half of the court glows in its player's colour; the bot's elbows stay down in its stances and it stands still at the fist bump; no more balls stuck bouncing in a corner; a foul ball looks faded with FOUL shown where it landed; your ball blocked into the other player's foul zone comes back at you live; the jersey's flag sits high on the back; CHANGE NAME works on the main menu again. Thanks to **astrobleem** for the bug report!\n\n**Discord:** https://discord.gg/KuNkSbVHzh\n**Quest (Meta store alpha):** https://www.meta.com/s/4NDP5YlGM\n**PC and source (GitHub):** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.12: FOUR CORNERS & TRAINING",
+  "color": "#4dffa6",
+  "image": "four_0312.png",
+  "text": "**🟩 FOUR CORNERS, a room for four.** A glass room turned 45 degrees with a floating platform in each corner. Pick the teams: **FREE-FOR-ALL**, **2 V 2** (partners in opposite corners), or **3 V 1**, where THE ONE's hits count double and their shield never breaks. Your ball passes through your teammates, the room's lights lean toward whoever leads, and a chime calls every new leader. Play it against three bots in PRACTICE > EXPERIMENTAL, or host it online for up to four people, with bots in the empty corners. It's brand new: tell us how it plays!\n\n**🌐 The experimental rooms online.** Host DIAMOND or FOUR CORNERS, and spectators can watch both, in VR or on the PC broadcast view.\n\n**🎯 TRAINING** (main menu): lessons in three tracks, each opening the next as you pass it. **THROWING**: targets floating near and far, power, bank shots, curve, moving targets, strikes and catching. **BLOCKING**: shield, shield angles, knuckle guards, shield or fist, and sending throws back into targets. **DODGING**: sidestep, duck, lean, and everything at once. Your best time and accuracy go on **worldwide leaderboards**.\n\n**Also new:** stronger bots now use the **slap shot**, sending their returning ball straight back in one swing; hosts can set the bot's level when it fills in; passthrough settings work in the experimental rooms; the waiting area's JOIN QUEUE button faces you again; and the player on the orange end now hears the right hit and win sounds.\n\n**Everyone needs 0.3.12 to play online.**\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.13: FIREBALL BLITZ",
+  "color": "#ff7a1a",
+  "image": "blitz_0313.png",
+  "text": "**🔥 FIREBALL BLITZ, a new room for up to four.** An octagon with its floor level with yours. Throw from either hand: your fireballs hop along the floor and fizzle out after a few bounces. Everyone has a health bar, hits count from the hips up, and knuckle guards are on. Each knockout sends that player to the dugout and the room closes in on whoever is left, with a short ceasefire while it moves. Last one standing wins. Hosts pick the health (1, 3, 5 or 10) and the balls (one, two, three or RAPID FIRE). Play it against bots in PRACTICE > EXPERIMENTAL, or host it online.\n\n**🟩 Rooms for four.** 3 V 1 now has **YOU ARE THE ONE** and **ONE TAKES TURNS**. Hosts can **MOVE PLAYERS** between corners, and FOUR CORNERS' floor is much closer. Up to eight people fit in a room, four playing and four waiting.\n\n**🤖 CHAMPION and UNBEATABLE attack.** They go for strikes left and right of you, then come at you hard once they hold three. Curves, wall banks, floor bounces and slap shots.\n\n**🔄 The room outlives its host.** If the host's headset sleeps or disconnects, the next player takes over and the match picks up where it was. Hosts can **HAND OFF HOST** any time, and idle rooms close on their own.\n\n**🎥 For streamers (PC):** Discord status, your own camera angles (MY CAMERAS), each player's-eye cameras, a webcam selfie in the corner, and a simpler controls window. **ROOM TALK: PRIVATE** lets a team talk strategy where spectators can watch but not hear.\n\n**Also new:** the version on the main menu, UPDATE NOW when a new version is out, a \"Sudden death!\" call, and a wider FIELD OF VIEW range (-50% to +50%).\n\n**Everyone needs 0.3.13 to play online.**\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.14: SHOT CLOCK & READY UP",
+  "color": "#4dffa6",
+  "image": "shotclock_0314.png",
+  "text": "**⏱️ The shot clock, on show.** Hold your ball in your end and a thin ring builds round your floor launchpad. When it turns red, every throw your opponent makes is an automatic strike against you until you throw again. You can see your opponent's ring too, so watch for the moment theirs runs out.\n\n**✅ READY UP in rooms for four.** FOUR CORNERS and FIREBALL BLITZ matches now start only when every player in the tank presses **A**, so nobody gets caught still finding their place. After each match everyone heads back to the waiting area: JOIN QUEUE to play again.\n\n**🔧 Fixed:** fireballs and balls breaking into square blocks after a long session on the headset. The voice hint by your hand now shows only for your first 10 seconds in a room.\n\n0.3.13 and 0.3.14 can still play together.\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.15: BALL LOOK-AHEAD",
+  "color": "#5ec8ff",
+  "image": "lookahead_0315.png",
+  "text": "**🌍 Playing someone far away? Try BALL LOOK-AHEAD ONLINE.** It's experimental and off by default: turn it on in SETTINGS → GRAPHICS AND VIEW. In someone else's room, everything you did with the ball used to wait a round trip for the host. Across the world that's a quarter of a second. Your ball hung in your hand after you let go, and the other player's ball arrived later than it really did. With it on, your throw leaves your hand the moment you let go, and a grab or catch is in your hand at once. Their ball is shown where it really is, so your blocks and dodges line up with what you see. The ball also moves smoothly instead of stuttering. The host still decides every point, and nothing changes for the host. Try it and tell us how it plays: MENU → REPORT BUG works for that too.\n\n**🔧 Fixed:** HAND OFF HOST no longer covers the GAMES ONLINE heading. The masculine body's chest sits a little higher and wider.\n\n0.3.14 and 0.3.15 play together online.\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.16: SOUND STUDIO",
+  "color": "#5ec8ff",
+  "image": "studio_title_0316.png",
+  "video": "sound_studio_0316.mp4",
+  "text": "**🎧 New: the SOUND STUDIO**, on the main menu next to CUSTOMIZE AVATAR. Try sounds right in the moment they belong to, across every part of the game: SHIELD, THROWS, BALL, HITS, MATCH and CROWD. Pick SHIELD and the coach throws straight at your shield, so you hear the block, the break and the recharge as in a match. The page stays open beside you, so you can change a sound and hear it straight away.\n\n**Try anything anywhere:** any of the game's own sounds in any slot, the community's new sounds as they arrive, or your own: put .wav files (WAV only) in the game's my_sounds folder and they show up as MINE, only on your headset.\n\n**Vote UP or DOWN** on the community's new sounds. The favourites become the game's official sounds. Want to make one? Propose it here or with the Sound proposal form on GitHub (docs/SOUND_STUDIO.md has the slots and the format).\n\n**🔧 Fixed:** rooms left open by an unattended headset now close after 10 minutes. The spectator hub shows WAITING FOR PLAYERS when nobody is playing, and its text no longer overlaps on the PC.\n\n0.3.14, 0.3.15 and 0.3.16 play together online.\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.17: BALL MARKS",
+  "color": "#5ec8ff",
+  "image": "ball_marks_0317.png",
+  "text": "**New: BALL MARKS.** Every bounce off the floor, a wall or the glass leaves a faint ripple in the thrower's colour that fades over a few seconds, so you can see where that angle landed and hit it again. A community idea!\n**New: CREDITS** on the HOW TO PLAY page.\n**New: The Crowd fills the stands in FOUR CORNERS and FIREBALL BLITZ.** Cheers, hearts and flags now pour out of the stands there too.\n\n**🔧 Fixed:**\n- Country flags are printed on the jersey and bend with it, no more paper flag sticking out of your back.\n- After quitting and restarting, the fireballs' glow could show a flag.\n- Quest 2 runs at 72 Hz for steady frames.\n- BALL LOOK-AHEAD now says it's for 1-v-1 online rooms.\n\n0.3.14 to 0.3.17 play together online.\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.18: UPDATE NOW",
+  "color": "#5ec8ff",
+  "text": "**New: UPDATE NOW updates the game right where you are** (Quest, store version). When a new version is out, UPDATE NOW shows DOWNLOAD UPDATE with its size, then the progress, then INSTALL AND RESTART. Your settings stay.\nCopies installed from GitHub or SideQuest now offer the store page too.\n\n0.3.14 to 0.3.18 play together online.\n\n**Quest:** update from your Library (alpha: https://www.meta.com/s/4NDP5YlGM)\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena is out now on the Meta Horizon Store",
+  "color": "#5ec8ff",
+  "image": "launch.png",
+  "text": "**🎉 Project Arena is out now on the Meta Horizon Store. It's free.**\n\nA VR disc sport on a neon court. Curve your throws, bank them off the walls, block with your shield, punch the ball back with your knuckle guards and dodge with your whole body. One match and you'll feel it.\n\n**What you can play:**\n🥏 1-v-1 online, or against practice bots from ROOKIE to UNBEATABLE\n🔥 FIREBALL BLITZ: up to 4 players, last one standing\n🟩 FOUR CORNERS: free-for-all, 2 v 2 or 3 v 1\n🎯 TRAINING: lessons with worldwide leaderboards\n👀 Watch live matches in VR or on a PC\n🎧 SOUND STUDIO: try the game's sounds and vote on new ones\n📱 The Crowd: fans cheer live from their phones (#the-crowd)\n\nQuest and PC VR players play each other online.\n\n**Already have the alpha?** It's the same app. Nothing to reinstall.\n**Like it?** A rating or review on the store page helps a lot, and it's the link to send your friends.\n\nThank you to everyone who played the alpha and sent in bugs and ideas.\n\n**Quest:** https://www.meta.com/experiences/1342896058915258/\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\nBugs → **#bug-reports** | Ideas → **#feedback-and-ideas**"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.19: STRIKE SPEED and better catches",
+  "color": "#5ec8ff",
+  "text": "**New: STRIKE SPEED, names on a click, and new sounds**\n⚡ **STRIKE SPEED** in the host's MATCH OPTIONS: REGULATION, FAST or FASTER\n🏷️ **PLAYERS' NAMES:** click the left stick for everyone's name over their head\n🔄 **DEFAULTS** on every settings page (press twice)\n🔥 **Fireball echoes** in FIREBALL BLITZ\n🔊 **New sounds:** an arena crowd that cheers your wins and groans at your losses, a community-made shield break, a new wall bounce, and a quieter arena\n\n**Better catches in someone else's room.** The host now judges your catch from where the ball was when you saw it, so returns land in your hand far more often. Your own ball is always yours to catch, and you can grab it as it rises from the spawner.\n\n**Fixed:** the view keeps its centre when you take the headset off and on; ball trails no longer show as arrows while you wait or watch; TRAINING and the SOUND STUDIO no longer change your MATCH OPTIONS (if FIST BUMP FIRST went off, turn it on once more).\n\n0.3.14 to 0.3.19 play together online. The better catches need a 0.3.19 host.\n\n**Quest:** update from your Library\n**PC:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "For developers: Project Arena in Unity",
+  "color": "#5ec8ff",
+  "text": "Project Arena in Unity, an open template to build your own version: https://github.com/jendoebelin/ProjectArena-Unity-Template"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.24: FIREBALL BLITZ in teams, hear the ball coming, and music",
+  "color": "#5ec8ff",
+  "text": "**New: FIREBALL BLITZ in teams.** TEAMS: FREE-FOR-ALL, 2 V 2 or 3 V 1. Your team's fireballs pass through you, THE ONE starts with triple health, and the last team standing wins. Online, everyone in the room needs 0.3.24.\n**New: hear the ball coming.** Every ball and fireball that can hurt you makes a soft rush of air as it flies at you, on your left or right as it is (SETTINGS > VOICE AND MUTES > BALL SOUND).\n**New: MY LOOKS.** CUSTOMIZE AVATAR keeps up to three looks of your own: SAVE, WEAR, CLEAR.\n**New: mutes that last.** Someone you MUTE stays muted whenever you meet again, even under a new name. SETTINGS > VOICE AND MUTES > MUTED PLAYERS lists them.\n**New: NEW BOT.** A new bot with its own outfit and stance, every match or on push.\n**New: music** in the lobby, with its volume and on/off for the menu and the game (SETTINGS).\n**New: MY BESTS** beside the main menu: your TRAINING bests and a TRAINING button.\n**New: notifications from The Crowd.** Tap the bell on https://crowd.aftersparc.com to be told when someone hosts an arena or a match starts.\n**New for streamers:** three PC cameras that follow the action: TRACKING, BALL CAM and UNDER FIRE.\n\n**🔧 Better and fixed:**\n- BALL LOOK-AHEAD in FOUR CORNERS and FIREBALL BLITZ: in someone else's four-player room your throws, grabs and blocks happen at once.\n- Four-player matches on The Crowd.\n- The countries you choose most come first.\n- PC VR runs at a higher priority.\n- A smoother start screen and a re-laid lobby (the posters are gone).\n- Fixes: MOVE PLAYERS in FIREBALL BLITZ, bots named BOT in four-player rooms, the gauntlets' tether.\n\n0.3.14 to 0.3.24 play together online.\n**Heads up:** from 2 December, versions before 0.3.20 will stop playing online. Practice and offline play keep working.\n\n**Quest:** update from your Library\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "the-crowd",
+  "title": "The Crowd: get notified when people are playing",
+  "color": "#ff6a1a",
+  "text": "Tap the 🔔 bell at the top of **https://crowd.aftersparc.com** to get a notification on your phone or computer when people are playing Project Arena.\n\n**You choose:**\n- Someone hosts an arena or a match starts, or only when a match starts\n- How often: at most every 30 minutes, every hour or every 3 hours\n- Quiet hours: 10 PM to 8 AM to start, change them any time\n\nNo sign-up and no account. Turning notifications off deletes them from the server.\n\n**Android or a computer** (Chrome, Edge, Firefox or Safari): tap the bell and allow notifications when your browser asks. On a computer they arrive while your browser is running.\n**iPhone:** open the page in Safari, tap **Share**, then **Add to Home Screen**. Open The Crowd from your home screen and tap the bell.\n\nSince 0.3.24 the players see your cheers rather than hear them: their end's lights flare, flags wave and hearts and stars burst from the stands."
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.25: THROW POWER and KNUCKLE RETURNS",
+  "color": "#5ec8ff",
+  "text": "**New: THROW POWER and KNUCKLE RETURNS** (a community request): two new options for the host, on the room page's **BOUNCES & POWER** (FOUR CORNERS: **POWER**).\n- **THROW POWER: NATURAL**: the ball's speed follows your effort more like a real throw. A light toss goes slow, a full throw still reaches top speed.\n- **KNUCKLE RETURNS: PUNCH**: your punch sets the return speed, not how fast the ball came in. A still fist drops it back softly, a real punch sends it hard.\n\nREGULATION stays the default. In the SQUARE, DIAMOND and FOUR CORNERS, and in TRAINING's MY OPTIONS. Everyone in the match needs 0.3.25.\n\n0.3.14 to 0.3.25 play together online.\n**Heads up:** from 2 December, versions before 0.3.20 will stop playing online. Practice and offline play keep working.\n\n**Quest:** update from your Library\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.26 is out",
+  "color": "#5ec8ff",
+  "text": "- **Simple setup**: a room's page opens on a few big buttons and START. CUSTOM SETTINGS still has everything, now with **MY SAVES** (three slots per room type).\n- **FULL EFFORT**: a harder step for THROW POWER and KNUCKLE RETURNS, as asked for.\n- **BOUNCES in FOUR CORNERS**.\n- **Livelier bots**: they taunt you when you stall and celebrate when they score. Lose a match to one and you may get an air guitar solo.\n- **Views while waiting**: press A to watch from other spots while you wait your turn.\n- **HAND POSITION** in SETTINGS > CONTROLLERS, to line your in-game hands up with your real ones.\n- Smoother watching from the waiting area and as a spectator, and a few fixes.\n- **PICO owners**: there is now a build for PICO 4, 4 Pro and 4 Ultra on GitHub and SideQuest, to install by hand. Same game, same online rooms as Quest and PC. It's our first PICO release, so tell us how it runs.\n\nFull notes are on GitHub. 0.3.14 to 0.3.26 play together online; from December 2, versions before 0.3.20 stop playing online.\n\n**Quest:** update from your Library\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.26-pico.apk), or SideQuest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.26.1 is out",
+  "color": "#5ec8ff",
+  "text": "- **TRAINING's leaderboards fixed**: finishing a lesson and opening its leaderboard said NO ANSWER. Your result now reaches the server as soon as you finish, and the leaderboard answers right there.\n- **PICO**: RESOLUTION 2X and 2.25X in SETTINGS > GRAPHICS AND VIEW, as a test.\n\nNothing else changes. 0.3.14 to 0.3.26.1 play together online; from December 2, versions before 0.3.20 stop playing online.\n\n**Quest:** update from your Library\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.26.1-pico.apk), or SideQuest"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.27 is out",
+  "color": "#5ec8ff",
+  "text": "Our biggest update yet.\n\n**On the court**\n- **STRIKE BY TOUCH**: any part of the ball crossing a strike zone counts, with 10 cm to spare.\n- **THE GUTTER**: a curved cove where the side walls meet the floor, 12 CM as standard; hosts can choose OFF, 12, 25 or 40 CM.\n- **Frosted strike zones** in their player's colour, exactly as big as they score, and back walls with a faint hex pattern.\n- **New host options**, all off unless chosen: FIRM throws, MAX EFFORT punches, WALLS: CLASSIC, CURVE ASSIST and AIM OFF WALLS.\n\n**Your look**\n- **FACE 5 and 6** on both bodies, with four new hairstyles.\n- **BUILD STRONG, LEAN and SOFT**, and **FACIAL HAIR**: mustache, goatee, short and long beard.\n- Two new outfits: **DRAGON SILK QIPAO** and **CHERRY POODLE SKIRT**, a circle skirt that twirls as you move.\n- **SIDE COLOR**: your end of the arena and your ball in a colour of your own.\n- **SEE BACK** in the avatar builder shows you from behind.\n- Country flags moved onto plain cloth, the PELURU TUXEDO's coat lined, and a fuller, rounder masculine body shape.\n\n**Bots**\n- They move like players: turning into blocks, sinking into low balls and twisting away from a dodge. A new bot comes every match, with NEW BOT NOW in SIMPLE SETUP.\n- **THE ROPE**: a new bot victory, a hologram jump rope recorded from real players.\n\n**Sound and settings**\n- **SOUNDS**: the game's sounds get their own volume, apart from music and voices.\n- The sound is rebalanced and warmer: every ball sounds alike whoever threw it, and your own shield, throws and strikes no longer shout over everything.\n- **HOVER TEXT**: point at an option and it says what it does.\n- Floor reflections show the players, bloom is stronger, and the frame-rate guard steps down gently.\n- Arms swing naturally: no snapping elbows or wing-like shoulders.\n- **Hand tracking** catches and grabs reach a little further.\n- **PICO**: RESOLUTION 2X and 2.25X are no longer a test.\n\n**Fixed**: a crash when closing the game while it loaded, SERVER NOT RESPONDING after the headset sat idle, hair under face shields, and HANDS APART after a restart.\n\nTHE GUTTER, STRIKE BY TOUCH and the new host options need everyone in the match on 0.3.27. Full notes are on GitHub. 0.3.14 to 0.3.27 play together online; from December 2, versions before 0.3.20 stop playing online.\n\n**Quest:** Alpha testers, update from your Library; everyone else on SideQuest or https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** Alpha testers, update from the Alpha channel; or https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.27-pico.apk), or SideQuest",
+  "image": "release_0327.png"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.28 is out",
+  "color": "#5ec8ff",
+  "text": "**Replays and clips**\n- **REPLAYS** (MULTIPLAYER > REPLAYS): turn it on, and after a match press REPLAY MY LAST MATCH to watch it again on a screen beside the menu: over the shoulder, from high above or either end, with pause, back 5 s and slow motion.\n- **MY REPLAYS**: save up to 5 matches and star the ones to keep.\n- **SAVE CLIP TO HEADSET**: up to 30 seconds with the game's own sounds, WIDE or TALL. AS SEEN keeps your camera; **AUTO** cuts it for you, over the shoulder as each ball comes in, with hits and strikes in slow motion.\n- **SAVE SCORE CARD**: the match's result as a picture, for leagues and tournaments.\n- Replays and clips never have anyone's voice.\n\n**Your look**\n- **TEAM LOGO**: 30 teams, worn as a country is: the logo, the kit and the colours.\n- **EYE COLOR**, 13 more hair colours and 10 more skin tones.\n- **SCARAB** and **SENTINEL**, two machine suits (SCARAB's antennae wiggle as you move), and the community's **HOPLITE** set: cuirass, cloak, crested helm and a leather skirt that sways.\n- Players lit by the arena: faces, cloth and armour each with their own sheen, and everyone blinks.\n- Hair ends in tips, and hands on the masculine body are a little larger.\n\n**Hands and gauntlets**\n- **THE CONTROLLER** gauntlet holds your headset's own controller, its trigger and grip moving as you press them, and every other gauntlet is now armour on a hand holding it (Quest 3 and 3S controllers for now).\n- The knuckle glass is a curved plate over the front of the fist.\n\n**Play**\n- Bots throw like players at you: off the walls, curved, off the floor and lobbed off the ceiling.\n- **CHANGE VIEW** from the FIREBALL BLITZ dugout, and **MY BESTS** under the training lessons.\n- A smaller download on the headset.\n\n**Fixed**: black specks on faces, hair going into the shoulders or out from under helmets, a name changed in a room never reaching its scoreboard, and HOVER TEXT covering words.\n\nFull notes are on GitHub. 0.3.20 to 0.3.28 play together online.\n\n**Quest:** update from your Library, or SideQuest, or https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** now on https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.28-pico.apk) or SideQuest; the PICO Store after PICO's review"
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.31 is out",
+  "color": "#5ec8ff",
+  "text": "**The effort card**\n- **THE EFFORT CARD**: after you pick a room, one card switches KNUCKLE GUARDS, SHIELDS and a TIMER or ROUNDS, and **EFFORT** sets the ball's feel in one press: **LESSER** (the standard up to 0.3.29), **STANDARD** or **HARDER** (firm throws, max effort punches, classic walls with curve assist, fast strikes, less ball growth, less aim assist). Everything is still in CUSTOM SETTINGS, and **ALL STANDARD** puts it all back.\n- **A new STANDARD**: lively walls with wall grip, bank and curve assist, natural throws (a light throw goes slow) and punch returns (your punch sets the speed), less aim assist and less ball growth. If you were on the standard settings, you move to the new STANDARD once; settings you changed yourself, and MY SAVES, stay as they are. TRAINING's lessons keep the rules they were made on.\n- **Statistics by effort**: online stats are kept for LESSER, STANDARD and HARDER too. Your standard matches so far were played at LESSER's settings, so they count as LESSER's.\n\n**Rooms and friends**\n- **APPLY NOW & START NEW MATCH**: hosts, CHANGE ROOM opens the card. APPLY TO NEXT MATCH lets the match play on; APPLY NOW ends it with no result, counted for nobody, and starts a new one on the new rules.\n- **SEND MY SETTINGS**: give one of your MY SAVES to someone in your room. Their game asks them first which slot to save it in.\n- **VOICE CHAT, the first time**: a panel shows which button to hold to talk, and that button glows gold on your controller.\n\n**Feel and sound, to try** (off to start)\n- **BUZZ BY BALL SIZE** (SETTINGS > CONTROLLERS): a bigger ball buzzes stronger and longer when you grab, catch and throw it.\n- **BALL SOUND BY SIZE** (SETTINGS > VOICE AND MUTES): a growing ball sounds deeper, with more of the arena's echo, and swells as it grows.\n\n**Smoother**\n- The arena takes far less work for the headset to draw, with the same look, and SMOOTH EDGES no longer drops to 2X after you open the headset's menu.\n- A hand the headset loses hangs at the player's side with its glove on, instead of a stiff arm with an empty sleeve, and gauntlet cuffs turn with the wrist.\n- **EFFORT by level** (MY STATS > EFFORT > BY LEVEL).\n- The HOPLITE set's leather strips are now the **HOPLITE PTERUGES** (they were the HOPLITE SKIRT).\n\n**Fixed**: FASTEST HAND and STRONGEST THROW could count a jump in the headset's tracking as your hand; only a speed your hand really held counts now. And with WALL GRIP on, the practice bots could step into their own ball coming back off the far wall.\n\nFull notes are on GitHub. 0.3.20 to 0.3.31 play together online.\n\n**Quest:** update from your Library, or SideQuest or https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** SideQuest or https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.31-pico.apk); PICO's store copy comes later"
+ },
+ {
+  "channel": "faq",
+  "title": "Project Arena FAQ: where everything is (0.3.31)",
+  "color": "#5ec8ff",
+  "text": "Every setting and where to find it, with the game's own pictures of each menu page and the button to press lit up:\nhttps://jendoebelin.github.io/ProjectArena-public/faq/\n\nSome of what's in it:\n- **Mic always on** instead of push to talk\n- **Knuckle guards and shields** on or off\n- **SIMPLE SETUP or CUSTOM SETTINGS**, and what **LESSER, STANDARD and HARDER** change\n- **Changing the room or the rules without leaving** (hosts), and **SEND MY SETTINGS** (guests)\n- **Saving your settings** with MY SAVES\n- **Your stats**, replays and clips\n- **Players' names**: click the left stick for names over heads; the big screen always shows them. A bot is always labelled BOT (a player called BOT is another story)\n\nPICO's store copy is still 0.3.26.1, so the answers marked 0.3.30+ aren't there yet. Got a question it doesn't answer? Ask in #help and we'll add it."
+ },
+ {
+  "channel": "announcements",
+  "title": "Project Arena 0.3.32 is out",
+  "color": "#5ec8ff",
+  "text": "**The ball**\n- **A new ball**: closed in dark triangle plates on its stand, in your hand and on its way home. It wakes as your glove comes near, sparks at a touch like a lighter catching, and charges fully when you grab it. Thrown, it opens into the plasma, rings and arcs. It turns with your hand, too.\n- **Returns come home to you**: a throw that misses comes back off the far wall aimed at its thrower's head, then flies straight. (With a player on an older version in the room, returns play as before.)\n- **THE FUSHIGI BALL**: press the left thumbstick, then **SUMMON BALL**, and toss a ball from hand to hand in the avatar builder or courtside while you wait for your turn. Only you see it, and it never goes into a match.\n\n**Look and feel**\n- **CODE RAIN** (SETTINGS > GRAPHICS AND VIEW): up close, where an avatar's legs end, they break up into tiny glowing pixels in its glow colour.\n- **PASSTHROUGH: PORTAL**: a window onto the other player's side of the court, your real room all round it. PORTAL AT, WIDTH and HEIGHT set where it stands and how big it is. **PEEK: KEEP BALL** keeps the ball, players and strike zones while you peek at your room.\n- **The buzz**: stronger, and only while you move the ball; a throw kicks harder, and the ball on its stand rocks when you touch it. **BUZZ: CLASSIC** is a new choice in SETTINGS > CONTROLLERS.\n- A new **HOPLITE** plate front, and the **STREET JACKET**, **ARENA JERSEY** and **TRAINING TEE** redone. Every avatar has legs now.\n- No more gaps between the arm and the gauntlet, and your own gauntlets match the mirror's.\n\n**Rooms and stats**\n- **MOVE MY STATS** (MY STATS): GET A CODE on one headset, ENTER A CODE on another (or after a reinstall), and your stats and leaderboard places come with you. No account needed.\n- **Classic options for hosts**: **BALL GROWTH: CLASSIC** and **STRIKES: RETURNS ONLY**, off to start.\n- The practice bots catch their own returns like a player would.\n\n**Fixed**: lesson boards showed a player's old name until they passed a lesson again.\n\nFull notes are on GitHub. 0.3.20 to 0.3.32 play together online.\n\n**Quest:** update from your Library, or https://github.com/jendoebelin/ProjectArena-public/releases/latest (SideQuest soon)\n**PC VR:** https://github.com/jendoebelin/ProjectArena-public/releases/latest\n**PICO:** https://github.com/jendoebelin/ProjectArena-public/releases/latest (ProjectArena-0.3.32-pico.apk); SideQuest soon, and PICO's store once its review is done"
+ },
+ {
+  "channel": "announcements",
+  "title": "Online play: older versions stop once 0.3.32 is out everywhere",
+  "color": "#5ec8ff",
+  "text": "**Heads up for online play.** Once 0.3.32 is out on **every** channel (the Meta store, the PICO store, SideQuest and GitHub), versions older than 0.3.32 stop connecting to our online community server: the lobby, online rooms and matches with players around the world, spectating, MY STATS and the leaderboards. We wait for all of them, so nobody is cut off before their own store or download page has the update.\n\nNothing else stops. Practice, TRAINING and offline play keep working on any version. **LAN play** (headsets on the same home network) doesn't use our server, so the switch doesn't affect it: any version from 0.3.13 on can play any other on LAN, and a mixed room plays the oldest game's way. If your game is too old for online play, it will tell you: \"UPDATE TO 0.3.32 OR NEWER TO PLAY ONLINE\".\n\n**Why:** 0.3.32 brings homing returns to every match and new host options, and they only work when everyone in the room has 0.3.32. Until the switch, a room with an older player plays that version's way for everyone, so both games always agree where the ball goes.\n\n**When 0.3.32 comes out:**\n• **Quest:** the store usually updates the game by itself. If yours hasn't, open Project Arena in the store and choose Update.\n• **PICO:** check for an update to Project Arena in the PICO store. PICO headsets don't always update games on their own.\n• **SideQuest / GitHub copies:** install the new release from the same place.\n\nStill on an old version now? 0.3.31 is out on every channel today, so updating now keeps you playing online until 0.3.32 arrives."
+ }
+]

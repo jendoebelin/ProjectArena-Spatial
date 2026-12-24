@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Project Arena for PICO headsets (./build.sh <mode> <set> pico; docs/PICO.md).
+     The version is the main manifest's: build.sh fills @VERSION_CODE@ and @VERSION_NAME@ in from AndroidManifest.xml,
+     so it is changed there only.
+     What differs from the Quest manifest: nothing of Meta's (no com.oculus.* feature, permission, metadata or
+     launcher category; no PASSTHROUGH), PICO's app metadata instead, and minSdk 29 (PICO 4 and 4 Pro run Android 10). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.projectarena.game"
+    android:versionCode="@VERSION_CODE@"
+    android:versionName="@VERSION_NAME@"
+    android:installLocation="auto">
+
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34" />
+
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+    <uses-feature android:name="android.hardware.vr.headtracking" android:required="false" android:version="1" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- voice chat in arena rooms (push-to-talk by default); asked for the first time you enter a room -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- bare hands (PICO OS 6, Space Pro): the headset asks the first time; without it the game plays on controllers -->
+    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+    <uses-permission android:name="org.khronos.openxr.permission.OPENXR" />
+    <uses-permission android:name="org.khronos.openxr.permission.OPENXR_SYSTEM" />
+
+    <queries>
+        <provider android:authorities="org.khronos.openxr.runtime_broker;org.khronos.openxr.system_runtime_broker" />
+        <intent>
+            <action android:name="org.khronos.openxr.OpenXRRuntimeService" />
+        </intent>
+        <intent>
+            <action android:name="org.khronos.openxr.OpenXRApiLayerService" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="Project Arena"
+        android:hasCode="false"
+        android:allowBackup="false"
+        android:extractNativeLibs="false">
+
+        <!-- PICO's settings for an OpenXR app that uses the standard (Khronos) loader
+             (developer.picoxr.com/document/native/metadata-setting, read 2026-11-22): a VR app, on OpenXR, and the oldest
+             PICO system version it runs on. 5900 = PICO OS 5.9.0, the first that works with the standard loader.
+             PICO's store refuses an upload without the last one. -->
+        <meta-data android:name="pvr.app.type" android:value="vr" />
+        <meta-data android:name="pvr.sdk.version" android:value="OpenXR" />
+        <meta-data android:name="pxr.sdk.version_code" android:value="5900" />
+        <!-- (in PICO's Unity manifest and Godot's PICO export beside pvr.app.type; not on PICO's native page. To be
+             seen on a headset: docs/PICO.md C1) -->
+        <meta-data android:name="pvr.display.orientation" android:value="180" />
+        <!-- bare hands, with controllers optional (PICO OS 6, Space Pro): PICO's own entries for it. Whether the system
+             reads them is not known: on PICO's emulator (2026-12-21) the launch in hand mode was refused ("Intercepted
+             for ControllerOnly") whatever "controller" said. That comes from the global setting need_hand_shank_<package>,
+             which PICO's store service (Matrix) writes from PICO's servers by package name: the store listing's
+             supported inputs, not this file -->
+        <meta-data android:name="handtracking" android:value="1" />
+        <meta-data android:name="controller" android:value="0" />
+
+        <activity
+            android:name="android.app.NativeActivity"
+            android:configChanges="density|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|uiMode"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resizeableActivity="false"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <meta-data android:name="android.app.lib_name" android:value="projectarena" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="org.khronos.openxr.intent.category.IMMERSIVE_HMD" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

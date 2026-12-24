@@ -1,0 +1,45 @@
+Project Arena
+Copyright (c) 2026 the Project Arena authors. Game code, tools, art and sound are original work,
+except the licensed sounds listed below.
+
+Third-party components shipped in the application:
+
+1. Khronos OpenXR loader (libopenxr_loader.so)
+   Copyright (c) 2017-2025 The Khronos Group Inc.
+   Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+   Source: https://github.com/KhronosGroup/OpenXR-SDK
+
+2. Android NDK native_app_glue (android_native_app_glue.c / .h)
+   Copyright (C) 2010 The Android Open Source Project
+   Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+3. Meta Platform SDK loader (libovrplatformloader.so), in the Meta Horizon Store version only
+   Copyright (c) Meta Platform Technologies, LLC and its affiliates. All rights reserved.
+   Used under the Meta Platform Technologies SDK License Agreement: https://developer.oculus.com/licenses/oculussdk/
+   (the store's ownership check; not part of this repository or the GitHub / SideQuest builds)
+
+4. stb_image (app/src/third_party/stb_image.h, v2.34), the picture decoder of THE CONTROLLER IN YOUR HAND's models
+   By Sean Barrett and contributors. Public domain (www.unlicense.org) or, if you prefer, the MIT License
+   (Copyright (c) 2017 Sean Barrett): https://github.com/nothings/stb
+
+5. WebXR Input Profiles assets: the generic-hand, from which astrobleem made the hands of THE CONTROLLER IN YOUR HAND
+   (app/assets_open/hand_quest3.mdl, hand_live_left.mdl / .skw, hand_live_right.mdl / .skw; app/assets_pico/hand_pico4.mdl,
+   hand_pico4u.mdl), and the PICO 4 and PICO 4 Ultra controllers' models the PICO build brings
+   (app/assets_pico/controllers/pico-4_*.glb, pico-4u_*.glb)
+   Copyright (c) 2019 Amazon. Licensed under the MIT License (contrib/props/controllers/LICENSE-webxr-input-profiles.md)
+   Source: https://github.com/immersive-web/webxr-input-profiles (packages/assets)
+   The controllers' models show their maker's trademarks, to show each device as it is; the licence does not grant
+   the use of those trademarks.
+
+Licensed sounds shipped in the application (not part of this repository, not under its CC BY 4.0 asset licence):
+
+- The arena crowd cheer: made with Suno (suno.com) on CrossGenGaming's paid plan, used under Suno's terms.
+- The crowd's disappointment: "Crowd Disappointment Reaction" by Universfield, from Pixabay (pixabay.com),
+  used under the Pixabay Content License.
+- The wall bounce: a bounce sound effect by u_57dzwigavg, from Pixabay, used under the Pixabay Content License.
+
+The shield break (app/assets_open/audio/oa_ShieldBreak.wav, from tools/recorded_audio/ShieldBreak.wav): a community
+contribution, layered from three Pixabay sound effects (by freesound_community, EAGLAXLE and DRAGON-STUDIO) under the
+Pixabay Content License, which allows new works made from them; used with the contributor's permission.
+
+Tools used to make the art (not shipped): Blender (GPL) with the MPFB2 add-on (GPL; its MakeHuman base meshes and targets are CC0).
