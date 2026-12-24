@@ -5,7 +5,7 @@ with your shield, dodge. This repository is its port to **PICO OS 6** (PICO Spac
 Program "Build with AI" competition as a port of an existing XR game (Meta Quest, PICO 4 and PC VR).
 
 **This is the game itself, not a rewrite.** It is the same C++ and OpenXR program that runs on the other headsets
-(no game engine), built for PICO OS 6 with what Space Pro adds: bare-hand play, and your room behind the court.
+(its own custom engine), built for PICO OS 6 with what Space Pro adds: bare-hand play, and your room behind the court.
 
 > **Where this stands (2026-12-22):** work in progress. The source here builds and plays in PICO's emulator with
 > webcam hand tracking. It has not yet run on a Space Pro headset.
